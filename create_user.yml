@@ -1,0 +1,12 @@
+---
+- name: creating user
+  hosts: all
+  gather_facts: yes
+  become: true
+  tasks:
+    - name: creating user liban 
+      user:
+        name: liibaan
+
+
+

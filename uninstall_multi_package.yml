@@ -1,0 +1,16 @@
+---
+- name: uninstall mutliple packages
+  hosts: all
+  gather_facts: no
+  tasks: 
+   - name: install packages
+     yum:
+              name: git
+       state: installed
+
+    
+      
+
+
+ 
+

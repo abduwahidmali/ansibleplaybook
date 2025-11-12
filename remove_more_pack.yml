@@ -1,0 +1,11 @@
+---
+- name: uninstalling multiple packgaes
+  hosts: all
+  become: true
+  gather_facts: yes
+  tasks: 
+   - name: uninstalling packages
+     yum: 
+       name: [ 'gzip' ]
+       state: absent
+    
